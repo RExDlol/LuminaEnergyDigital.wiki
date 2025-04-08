@@ -10,3 +10,7 @@
 * [Raycast](https://github.com/RExDlol/LuminaEnergyDigital/wiki/Raycast)
 * [Set_life()](https://github.com/RExDlol/LuminaEnergyDigital/wiki/Set_life(-))
 * [Shaders](https://github.com/RExDlol/LuminaEnergyDigital/wiki/Shaders)
+
+***
+## Custom Presets
+* [Custom Presets](https://github.com/RExDlol/LuminaEnergyDigital/wiki/Custom-Presets)

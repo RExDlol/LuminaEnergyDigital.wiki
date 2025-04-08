@@ -21,9 +21,38 @@ in the current version of **LeD** (1.0.0) just the **cone** type will use all of
 the number of rays will make it smoother, but less optmized.
 
 # Drawing a circle with raycast
-the circle will use the number of rays and the optimizer, the second argument. more optimizer means fps that means less smoothness
+
 `Create event`
 ```gml
-light.draw_light(128, 3) // 128 = number of rays, 3 = optimizer factor
-
+light = new Light(100, 100, 100, 1, c_orange, obj_wall);
+light.set_candle_type("none");
+light.set_shadow_type("circ")
 ```
+`Draw Event`
+the circle will use the number of rays and the optimizer, the second argument. more optimizer means fps that means less smoothness
+```gml
+light.update(mouse_x, mouse_y)
+light.draw_light(128, 3) // 128 = number of rays, 3 = optimizer factor
+``` 
+
+# Drawing a cone with raycast
+
+The cone is more complex. It uses the same sytem, but need more arguments. It is:
+1. number of rays 
+2. direction
+3. fov
+4. max_dist
+5. optimizer
+
+`Create Event`
+```gml
+light = new Light(100, 100, 100, 1, c_orange, obj_wall);
+light.set_candle_type("none");
+light.set_shadow_type("cone")
+```
+`Draw Event`
+```gml
+light.update(mouse_x, mouse_y)
+light.draw_light(128, 0, 60, 100, 1);
+``` 
+

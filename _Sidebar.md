@@ -1,5 +1,5 @@
 
-# Glossary
+# Road
 ## Basic
 * [Home](https://github.com/RExDlol/LuminaEnergyDigital/wiki)
 * [Basic Constructor & Methods](https://github.com/RExDlol/LuminaEnergyDigital/wiki/Basic-Constructor-&-methods)

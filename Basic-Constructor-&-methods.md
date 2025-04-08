@@ -42,5 +42,8 @@ and then, finally, draw with the method `.draw_light()`
 * "candle+circ" ► use the effect of the candle with the raycast circ
 * "cone" ► a cone (it's affected to candle types)
 
+## .update(mouse_x, mouse_y)
+
+if you want your light moving every frame, use the update method. i used in mouse_x and mouse_y
 
 

@@ -24,6 +24,6 @@ gpu_set_blendmode(bm_normal);
 // Applying it!
 
 // Result
+```
 ![image](https://github.com/user-attachments/assets/9a8bceab-8ffb-4251-899e-2342567bbe97)
 
-```

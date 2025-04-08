@@ -53,6 +53,6 @@ light.set_shadow_type("cone")
 `Draw Event`
 ```gml
 light.update(mouse_x, mouse_y)
-light.draw_light(128, 0, 60, 100, 1);
+light.draw_light(128, 0, 60, 100, 1); // i used optimizer as 1 because 128 rays is a "balanced" ammount
 ``` 
 
